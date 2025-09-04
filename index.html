@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca por CPF</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Sobre</a>
+      <a href="#">Contatos</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Buscar Pessoa pelo CPF</h1>
+
+    <select id="valorDigitado">
+        <option value="">Selecione um CPF</option>
+      </select>
+      <button onclick="valor()">Buscar</button>
+      
+    <div id="erro"></div>
+
+    <!-- Card -->
+    <div class="card" id="resultado">
+      <div id="imagem"></div>
+      <div id="nome"></div>
+      <div id="sobrenome"></div>
+      <div id="cidade"></div>
+      <div id="pais"></div>
+      <div id="link"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

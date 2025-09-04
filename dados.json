@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "cpf": 10293847566,
+    "nome": "Sofia",
+    "sobrenome": "Martinez",
+    "cidade": "Lisboa",
+    "pais": "Portugal",
+    "link": "https://pt.wikipedia.org/wiki/Lisboa",
+    "imagem": "<img src='img/pessoa1.jpg' width='200px'>"
+  },
+  {
+    "id": 2,
+    "cpf": 56473829100,
+    "nome": "Mateus",
+    "sobrenome": "Oliveira",
+    "cidade": "Madrid",
+    "pais": "Espanha",
+    "link": "https://pt.wikipedia.org/wiki/Madrid",
+    "imagem": "<img src='img/libano.webp' width='200px'>"
+  },
+  {
+    "id": 3,
+    "cpf": 99887766554,
+    "nome": "Elena",
+    "sobrenome": "Petrova",
+    "cidade": "Moscou",
+    "pais": "Rússia",
+    "link": "https://pt.wikipedia.org/wiki/Moscovo",
+    "imagem": "<img src='img/pessoa2.jpeg' width='200px'>"
+  },
+  {
+    "id": 4,
+    "cpf": 44556677889,
+    "nome": "Kenji",
+    "sobrenome": "Tanaka",
+    "cidade": "Tóquio",
+    "pais": "Japão",
+    "link": "https://pt.wikipedia.org/wiki/T%C3%B3quio",
+    "imagem": "<img src='img/images (1).jfif' width='200px'>"
+  },
+  {
+    "id": 5,
+    "cpf": 22334455667,
+    "nome": "Amira",
+    "sobrenome": "Hassan",
+    "cidade": "Cairo",
+    "pais": "Egito",
+    "link": "https://pt.wikipedia.org/wiki/Cairo",
+    "imagem": "<img src='img/pessoa.jfif' width='200px'>"
+  },
+  {
+    "id": 6,
+    "cpf": 33445566778,
+    "nome": "Luca",
+    "sobrenome": "Bianchi",
+    "cidade": "Roma",
+    "pais": "Itália",
+    "link": "https://pt.wikipedia.org/wiki/Roma",
+    "imagem": "<img src='img/images.jfif' width='200px'>"
+  },
+  {
+    "id": 7,
+    "cpf": 55667788990,
+    "nome": "Ana",
+    "sobrenome": "Schneider",
+    "cidade": "Berlim",
+    "pais": "Alemanha",
+    "link": "https://pt.wikipedia.org/wiki/Berlim",
+    "imagem": "<img src='img/pessoaa.jfif' width='200px'>"
+  },
+  {
+    "id": 8,
+    "cpf": 66778899001,
+    "nome": "Diego",
+    "sobrenome": "Ramirez",
+    "cidade": "Buenos Aires",
+    "pais": "Argentina",
+    "link": "https://pt.wikipedia.org/wiki/Buenos_Aires",
+    "imagem": "<img src='img/images (1).jfif' width='200px'>"
+  },
+  {
+    "id": 9,
+    "cpf": 77889900112,
+    "nome": "Chloe",
+    "sobrenome": "Dubois",
+    "cidade": "Paris",
+    "pais": "França",
+    "link": "https://pt.wikipedia.org/wiki/Paris",
+    "imagem": "<img src='img/pessoa.jpg' width='200px'>"
+  },
+  {
+    "id": 10,
+    "cpf": 88990011223,
+    "nome": "Ethan",
+    "sobrenome": "Johnson",
+    "cidade": "Nova Iorque",
+    "pais": "Estados Unidos",
+    "link": "https://pt.wikipedia.org/wiki/Nova_Iorque",
+    "imagem": "<img src='img/images.jfif' width='200px'>"
+  }
+]
+
+
+  
